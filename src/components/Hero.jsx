@@ -36,7 +36,7 @@ const Hero = () => {
         className="absolute inset-0 z-0 pointer-events-none"
       >
         <img 
-          src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=2000&auto=format&fit=crop" 
+          src="/4.webp" 
           alt="Background"
           className="w-full h-full object-cover filter brightness-[0.45]"
         />

@@ -31,7 +31,7 @@ const FeaturedProduct = () => {
           >
             {/* Main Image */}
             <img 
-              src="https://pngimg.com/d/burger_sandwich_PNG4135.png" 
+              src="/5.webp" 
               alt="Signature Smash" 
               className="w-full max-w-[580px] drop-shadow-[0_45px_55px_rgba(0,0,0,0.8)] group-hover:scale-105 transition-transform duration-700"
             />
